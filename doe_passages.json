@@ -1,0 +1,38 @@
+[
+  {
+    "passage_id": "DOE-VIBRATION",
+    "document_title": "Maintain Pumping Systems Effectively (Pumping Systems Tip Sheet #5)",
+    "section": "Predictive Actions — Vibration analysis",
+    "pdf_page": 1,
+    "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/maintain_pumping_systemsts5.pdf#page=1",
+    "text": "Changes in vibration measurements over time are more informative than a single reading. Both vibration amplitude and frequency trends can help flag developing equipment problems.",
+    "text_kind": "paraphrase"
+  },
+  {
+    "passage_id": "DOE-SEALS",
+    "document_title": "Maintain Pumping Systems Effectively (Pumping Systems Tip Sheet #5)",
+    "section": "Preventive Actions",
+    "pdf_page": 1,
+    "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/maintain_pumping_systemsts5.pdf#page=1",
+    "text": "Pump preventive maintenance includes checking coupling alignment and monitoring mechanical seals. Seal leakage is assessed against applicable specifications.",
+    "text_kind": "paraphrase"
+  },
+  {
+    "passage_id": "DOE-SYSTEM",
+    "document_title": "Improving Pumping System Performance: A Sourcebook for Industry, Second Edition",
+    "section": "Introduction — The Systems Approach",
+    "pdf_page": 5,
+    "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf#page=5",
+    "text": "Recurring seal or bearing replacements can draw attention away from the system conditions contributing to the problem. A systems review starts by establishing current operating conditions and looking at how the pump and wider process interact.",
+    "text_kind": "paraphrase"
+  },
+  {
+    "passage_id": "DOE-SERVICE",
+    "document_title": "Improving Pumping System Performance: A Sourcebook for Industry, Second Edition",
+    "section": "Basic Pump Maintenance — Common Failures",
+    "pdf_page": 37,
+    "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf#page=37",
+    "text": "The consequences of a pump failure depend on the application. A seal leak in hazardous or corrosive fluid service can have different implications than one in another service, and loss of a bearing can interrupt operation.",
+    "text_kind": "paraphrase"
+  }
+]

@@ -1,0 +1,20 @@
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+.venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# macOS and editor files
+.DS_Store
+.vscode/
+
+# Streamlit local secrets and local reference PDFs
+.streamlit/secrets.toml
+/reference_material/
+
+# Generated handoff exports
+pump-maintenance-handoff.docx

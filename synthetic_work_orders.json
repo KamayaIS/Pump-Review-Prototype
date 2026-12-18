@@ -1,0 +1,20 @@
+[
+  {
+    "work_order_id": "SYN-01",
+    "note": "P-218 vibration up two shifts in a row. Operator suspected alignment.",
+    "inspection_outcome": "Alignment was recorded within limits. The inspection left the source of the vibration open.",
+    "synthetic": true
+  },
+  {
+    "work_order_id": "SYN-02",
+    "note": "P-305 seal replaced last month. Same symptom returned following a change in the operating schedule.",
+    "inspection_outcome": "Operating history documented a change in service conditions. The work order did not establish a cause.",
+    "synthetic": true
+  },
+  {
+    "work_order_id": "SYN-03",
+    "note": "P-412 seal leak observed. Referred for inspection.",
+    "inspection_outcome": "Inspection recorded worn seal faces. The reason for the wear remained open.",
+    "synthetic": true
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {"record_id":"SHIFT-P104-2026-12-08-A","asset_id":"P-104","date":"2026-12-08","record_type":"shift_log","summary":"Operator reported a seal leak during the shift; no flow measurement was recorded.","synthetic":true},
+  {"record_id":"WO-P104-2026-12-10","asset_id":"P-104","date":"2026-12-10","record_type":"work_order","summary":"Seal replaced to address a reported leak.","synthetic":true},
+  {"record_id":"SHIFT-P104-2026-12-12-B","asset_id":"P-104","date":"2026-12-12","record_type":"shift_log","summary":"Vibration observed after the seal repair.","synthetic":true},
+  {"record_id":"SHIFT-P104-2026-12-14-A","asset_id":"P-104","date":"2026-12-14","record_type":"shift_log","summary":"Operator again noted vibration; the log contains no instrument readings or confirmed cause.","synthetic":true},
+  {"record_id":"WO-P104-2026-12-15","asset_id":"P-104","date":"2026-12-15","record_type":"work_order","summary":"Follow-up review requested for recurring vibration and reported lower flow; no comparable flow readings were attached.","synthetic":true},
+  {"record_id":"SHIFT-P104-2026-12-16-A","asset_id":"P-104","date":"2026-12-16","record_type":"shift_log","summary":"Utility-water operating demand was noted as variable; no link to the pump symptoms was established.","synthetic":true},
+  {"record_id":"SHIFT-P105-2026-11-24-A","asset_id":"P-105","date":"2026-11-24","record_type":"shift_log","summary":"Shift log noted variable supply-tank level; no pump alarm was recorded.","synthetic":true},
+  {"record_id":"WO-P105-2026-11-28","asset_id":"P-105","date":"2026-11-28","record_type":"work_order","summary":"Inlet pressure indication reviewed after an operator query; the work order did not establish a pump fault.","synthetic":true},
+  {"record_id":"SHIFT-P105-2026-12-03-B","asset_id":"P-105","date":"2026-12-03","record_type":"shift_log","summary":"Brief flow variation reported during changing utility-water demand; no comparable readings were logged.","synthetic":true},
+  {"record_id":"WO-P105-2026-12-09","asset_id":"P-105","date":"2026-12-09","record_type":"work_order","summary":"Routine maintenance record notes no confirmed cause related to the earlier reports.","synthetic":true}
+]
